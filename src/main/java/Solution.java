@@ -48,8 +48,8 @@ public class Solution {
                 i++;
                 b+=symbol;
           } 
-          b+=\n;
-                      a++;
+          b+="\n";
+        a++;
         }
        
         
